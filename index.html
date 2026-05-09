@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Matter.js for Antigravity -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="gravity-wrapper">
+        <nav id="navbar" class="navbar">
+            <div class="nav-left">
+                <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo">
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">New & Popular</a></li>
+                    <li><a href="#">My List</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <i data-lucide="search" class="icon"></i>
+                <a href="#" class="nav-kids">Kids</a>
+                <i data-lucide="bell" class="icon"></i>
+                <div class="profile">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="User Profile">
+                    <i data-lucide="chevron-down" class="icon-small"></i>
+                </div>
+                <div class="hamburger">
+                    <i data-lucide="menu" class="icon"></i>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero" id="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Stranger Things</h1>
+                <div class="hero-metadata">
+                    <span class="match">98% Match</span>
+                    <span class="year">2022</span>
+                    <span class="rating">TV-14</span>
+                    <span class="seasons">4 Seasons</span>
+                    <span class="hd">HD</span>
+                </div>
+                <p class="hero-description">
+                    When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-play"><i data-lucide="play" class="icon-btn" fill="currentColor"></i> Play</button>
+                    <button class="btn btn-info"><i data-lucide="info" class="icon-btn"></i> More Info</button>
+                </div>
+            </div>
+            <div class="hero-fade-bottom"></div>
+        </header>
+
+        <main id="main-content">
+            <!-- Movie rows will be dynamically injected here by script.js -->
+        </main>
+
+        <footer class="footer">
+            <div class="social-links">
+                <i data-lucide="facebook"></i>
+                <i data-lucide="instagram"></i>
+                <i data-lucide="twitter"></i>
+                <i data-lucide="youtube"></i>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#">Audio Description</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Gift Cards</a></li>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy</a></li>
+            </ul>
+            <div class="footer-actions">
+                <button class="service-code">Service Code</button>
+                <button id="antigravity-btn" class="easter-egg-btn">Google Antigravity</button>
+            </div>
+            <p class="copyright">&copy; 2026 Netflix Clone Inc.</p>
+        </footer>
+    </div>
+    <!-- Overlay for gravity canvas -->
+    <div id="canvas-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
